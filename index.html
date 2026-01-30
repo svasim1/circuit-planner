@@ -1,60 +1,49 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Circuit Planner</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
     <div class="container">
-        <header>
-            <h1>Circuit Planner</h1>
-        </header>
+      <header>
+        <h1>Circuit Planner</h1>
+      </header>
 
-        <main>
-            <aside class="components-panel">
-                <h2>Components</h2>
-                <div class="components-list">
-                    <div class="component" draggable="true" data-type="battery">
-                        <div class="component-icon">+</div>
-                        <p>Battery</p>
-                    </div>
-                    <div class="component" draggable="true" data-type="resistor">
-                        <div class="component-icon">R</div>
-                        <p>Resistor</p>
-                    </div>
-                    <div class="component" draggable="true" data-type="led">
-                        <div class="component-icon">L</div>
-                        <p>LED</p>
-                    </div>
-                    <div class="component" draggable="true" data-type="switch">
-                        <div class="component-icon">S</div>
-                        <p>Switch</p>
-                    </div>
-                    <div class="component" draggable="true" data-type="capacitor">
-                        <div class="component-icon">C</div>
-                        <p>Capacitor</p>
-                    </div>
-                </div>
-            </aside>
+      <main>
+        <aside class="components-panel">
+          <h2>Components</h2>
+          <div class="components-list">
+            <!-- Toolbox is built by JavaScript based on unlocked level -->
+          </div>
+        </aside>
 
-            <div class="workspace-container">
-                <div class="canvas" id="canvas">
-                    <p class="canvas-hint">Drag components here</p>
-                </div>
-                <div class="info-panel">
-                    <h3>Info</h3>
-                    <p id="info-text">Select a component</p>
-                </div>
+        <div class="workspace-container">
+          <div class="canvas" id="canvas">
+            <p class="canvas-hint">Drag components here</p>
+          </div>
+          <div class="info-panel">
+            <div class="mission-panel">
+              <h3>Mission</h3>
+              <p><strong>Level:</strong> <span id="level-value">1</span></p>
+              <p id="mission-title"></p>
+              <p id="mission-goal"></p>
             </div>
-        </main>
+            <h3>Info</h3>
+            <p id="info-text">Select a component</p>
+            <h3>Status</h3>
+            <p id="status-text">Circuit is open</p>
+          </div>
+        </div>
+      </main>
 
-        <footer>
-            <button id="clear-btn" class="btn">Clear</button>
-        </footer>
+      <footer>
+        <button id="clear-btn" class="btn">Clear</button>
+      </footer>
     </div>
 
-    <script src="script.js"></script>
-</body>
+    <script src="app.js"></script>
+  </body>
 </html>
